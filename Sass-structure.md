@@ -29,3 +29,12 @@ A normal setup is this:
 
 The css is only compiled on development machines, so don't worry about breaking stuff when going live. As far as sass and compass is concerned, there is no "live". 
 
+## Variables
+
+Below is a list of all variables in bluebottle:
+
+Variables | Usage
+----------|------
+foo       | foo
+bar       | bar
+baz       | baz
