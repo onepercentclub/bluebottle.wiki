@@ -33,8 +33,8 @@ The css is only compiled on development machines, so don't worry about breaking 
 
 Below is a list of all variables in bluebottle:
 
-Variables | Usage
-----------|------
-foo       | foo
-bar       | bar
-baz       | baz
+Variables 	   | Usage
+-------------------|-------------------------------------
+`$base-font`       | Used for setting the base font
+`$border-radius`   | Used for settings the border-radius
+`baz`       	   | baz
