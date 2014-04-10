@@ -1,3 +1,6 @@
+**This document is outdated**
+Please see [[Howto Grunt]]
+
 This document explains the scss files structure in bluebottle and how to override it.
 
 The bluebottle scss files are located under /bluebottle/common/static/sass.
