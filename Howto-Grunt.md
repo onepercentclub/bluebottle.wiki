@@ -1,4 +1,4 @@
-# Prerequisites
+## Prerequisites
 
 ### Ruby
 
@@ -36,7 +36,7 @@ It is possible that your system will complain about not having a grunt-cli avail
 
 Your system should now be ready to render sass.
 
-# Commands
+## Commands
 
 There are two grunt tasks currently available for rendering the sass.
 
@@ -46,10 +46,10 @@ There are two grunt tasks currently available for rendering the sass.
 
 `grunt watch` - this task watches the sass directory for changes, and runs the `compass:dev` task if anything changes. For development.
 
-# Note for new projects
+## Note for new projects
 
 When creating a new project, the Gruntfile has to be added to the project. You can copy one over from an existing project, and adjust the paths. 
 
-# Improvements
+## Improvements
 
 * Maybe reference bluebottle in the env folder. Now it is a relative path to the bluebottle folder.
