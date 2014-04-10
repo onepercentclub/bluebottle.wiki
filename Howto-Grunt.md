@@ -1,6 +1,6 @@
 # Prerequisites
 
-You need a working ruby install, because sass and compass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
+You need a working ruby install, because sass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
 
 `sudo apt-get install ruby` - Debian, Ubuntu
 
