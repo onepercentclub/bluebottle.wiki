@@ -1,4 +1,4 @@
-## Virtualenvwrapper with Zsh
+### Setup with Zsh
 
 Create virtualenv with same name as directory for git checkout
 
