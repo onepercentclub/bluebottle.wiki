@@ -19,4 +19,4 @@ Unset DJANGO_SETTINGS_MODULE when deactivating the env
 
     echo "unset DJANGO_SETTINGS_MODULE" >> ~/.virtualenvs/booking/bin/postdeactivate
 
-Add 'virtualenvwrapper' plugin to zsh so that the env is automatically loaded when entering the project directory.
+Add 'virtualenvwrapper' plugin to zsh/oh-my-zsh so that the env is automatically loaded when entering the project directory.
