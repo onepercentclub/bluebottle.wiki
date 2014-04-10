@@ -46,9 +46,9 @@ There are two grunt tasks currently available for rendering the sass.
 
 `grunt watch` - this task watches the sass directory for changes, and runs the `compass:dev` task if anything changes. For development.
 
-## Note for new projects
+## Note on new projects
 
-When creating a new project, the Gruntfile has to be added to the project. You can copy one over from an existing project, and adjust the paths. 
+When creating a new project, the Gruntfile has to be added to the project. You can copy one over from an existing project, and adjust the paths. You also have to either add the dependencies by hand (in the package.json file) or run `npm install grunt-contrib-compass --save` to install and automatically save it to the package.json file.
 
 ## Improvements
 
