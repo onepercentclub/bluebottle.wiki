@@ -40,9 +40,11 @@ Your system should now be ready to render sass.
 
 There are two grunt tasks currently available for rendering the sass.
 
-`grunt compass:dev` - for development usage. This will render the css unminified and put in debug information. This tasks has been added to `grunt watch` as well, so if you change stuff in the sass directory, the sass will render
+`grunt compass:dev` - for development usage. This will render the css unminified and put in debug information. 
 
 `grunt compass:dist` - for distribution. The will minify the sass.
+
+`grunt watch` - this task watches the sass directory for changes, and runs the `compass:dev` task if anything changes. For development.
 
 # Note for new projects
 
