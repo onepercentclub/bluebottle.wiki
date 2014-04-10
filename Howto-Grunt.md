@@ -1,0 +1,40 @@
+# Prerequisites
+
+You need a working ruby install, because sass and compass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
+
+`sudo apt-get install ruby` - Debian, Ubuntu
+
+For other systems, see this: [[https://www.ruby-lang.org/en/installation/#package-management-systems]].
+
+You also need to install compass (a ruby gem).
+
+`gem install compass`
+
+Some systems need the use of sudo to install gems (depending on where the gems are located):
+
+`sudo gem install compass`
+
+You need to install the grunt modules for compass. This is already added to the package.json file. You can install it with the command:
+
+`npm install`
+
+It is possible that your system will complain about not having a grunt-cli available. Then install this as well
+
+`npm install grunt-cli`
+
+Your system should now be ready to render sass.
+
+# Commands
+
+There are two grunt tasks currently available for rendering the sass.
+
+`grunt compass:dev` - for development usage. This will render the css unminified and put in debug information. This tasks has been added to `grunt watch` as well, so if you change stuff in the sass directory, the sass will render
+`grunt compass:dist` - for distribution. The will minify the sass.
+
+# Note for new projects
+
+When creating a new project, the Gruntfile has to be added to the project. You can copy one over from an existing project, and adjust the paths. 
+
+# Improvements
+
+* Maybe reference bluebottle in the env folder. Now it is a relative path to the bluebottle folder.
