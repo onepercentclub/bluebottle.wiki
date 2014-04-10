@@ -1,6 +1,6 @@
 ## Virtualenvwrapper with Zsh
 
-create virtualenv with same name as directory for git checkout
+Create virtualenv with same name as directory for git checkout
 
     cd <onepercentclub-site>
     mkvirtualenv onepercentclub-site
