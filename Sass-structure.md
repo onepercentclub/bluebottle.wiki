@@ -38,3 +38,5 @@ Variables 	   | Usage
 `$base-font`       | Used for setting the base font
 `$border-radius`   | Used for settings the border-radius
 `baz`       	   | baz
+
+**This document is still work in progress.**
