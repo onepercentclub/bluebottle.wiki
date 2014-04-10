@@ -1,10 +1,20 @@
 # Prerequisites
 
+### Ruby
+
 You need a working ruby install, because sass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
 
 `sudo apt-get install ruby` - Debian, Ubuntu
 
 For other systems, see this: [[https://www.ruby-lang.org/en/installation/#package-management-systems]].
+
+#### Ruby version manager
+
+It's also possible to install the Ruby Version Manager (RVM). RVM is a shell wrapper for ruby, which gives you the added benefit of changing ruby versions easily and installing gems in your home dir, thus not having to use the sudo command (and many more). This is more for advanced users. The above mentioned approach should work fine, and is more suited for the live environment.   
+
+For more info, check [[https://rvm.io/]].
+
+### Compass
 
 You also need to install compass (a ruby gem).
 
@@ -13,6 +23,8 @@ You also need to install compass (a ruby gem).
 Some systems need the use of sudo to install gems (depending on where the gems are located):
 
 `sudo gem install compass`
+
+### Grunt modules
 
 You need to install the grunt modules for compass. This is already added to the package.json file. You can install it with the command:
 
