@@ -1,5 +1,21 @@
 ## Prerequisites
 
+### Node
+
+You need a working nodejs install including the npm package manager. On a mac you can install node via homebrew with the command:
+
+`brew install node`
+
+This will install npm as well. 
+
+On windows you can use the installer.
+
+For more info, look here: [[http://nodejs.org/]]
+
+On linux, use apt-get to install node.
+
+`sudo apt-get install nodejs`
+
 ### Ruby
 
 You need a working ruby install, because sass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
