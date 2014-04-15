@@ -1,5 +1,9 @@
 ## Prerequisites
 
+### Homebrew (Mac OS X only)
+
+Follow the instructions here: [[http://brew.sh/]].
+
 ### Node
 
 You need a working nodejs install including the npm package manager. On a mac you can install node via homebrew with the command:
