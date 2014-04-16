@@ -20,6 +20,8 @@ On linux, use apt-get to install node.
 
 `sudo apt-get install nodejs`
 
+NB Make sure not to install an package called `node` here!
+
 ### Ruby
 
 You need a working ruby install, because sass is written in Ruby. On Mac OS ruby is installed by default. On linux you can accomplish this by running:
