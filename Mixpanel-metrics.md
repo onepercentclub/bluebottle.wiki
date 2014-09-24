@@ -48,6 +48,8 @@ Below is an overview of the events we currently track in the 1%Club website. We 
 * Edit fundraiser (properties: "project title", "title") - 1%Club
 * Project detail (properties: "title") - Bluebottle
 * Task detail (properties: "title") - Bluebottle
+
+Route events
 * Donation list - 1%Club
 * Payment details - 1%Club
 * Payment signup - 1%Club
