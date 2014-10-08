@@ -20,10 +20,10 @@ Payment app backend models
 https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
 
 Monthly donations
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f04769
 
 Donation Ember models
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f04769
 
 Wallpost backend models
 TBD
