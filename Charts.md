@@ -3,16 +3,16 @@ Since August 2014 we started using LucidChart for charting. Below is an overview
 
 ## Workflows
 Git flow
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/a8da256f-9879-4d70-b559-b756b964caf7
 
 API flow for payments
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/fe47a2ff-faec-4ed3-a026-8b03519175c6
 
 Donation flow chart
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f04769
 
 Payout flow
-https://www.lucidchart.com/invitations/accept/eb33c5fb-8d5a-46dc-916e-3c77e1a4b684
+https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f04769
 
 
 ## Data models
