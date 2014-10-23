@@ -25,6 +25,9 @@ https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f047
 Donation Ember models
 https://www.lucidchart.com/invitations/accept/51c02956-5f6d-4996-acfb-065080f04769
 
+Comparison between old PaymentLog model and new PaymentLog model and references for migration
+https://www.lucidchart.com/invitations/accept/72428c38-163b-4772-9efb-666bb4f13eb0
+
 Wallpost backend models
 TBD
 
