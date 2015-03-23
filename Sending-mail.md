@@ -5,13 +5,14 @@ Until recently, many versions of send_mail() were used throughout the code. In s
 This has changed. We now use Celery to handle asynchronous mail sending. Furthermore, we use a single unified approach to sending mail.
 
 ## How-to
-To send email, import send_mail from bluebottle.utils.email_backend.
+To send email, import send_mail() from bluebottle.utils.email_backend.
 
 Once imported, you should call the function with the following arguments:
 
 * template_name (string with path to template without the file extension, e.g. 'bb_donations/mails/new_oneoff_donation_fundraiser.mail')
 * subject (translated subject, e.g., _('You received a new donation'))
 * to (recipient in the form of a user object)
+* You can specify additional keyword arguments which will be passed on to the email context  
 
 There are a few things to keep in mind when sending mail.
 
